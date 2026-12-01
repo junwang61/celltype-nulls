@@ -1,0 +1,110 @@
+supertype,subclass,class,n_nuclei
+Chandelier_1,Chandelier,Neuronal: GABAergic,1500
+Chandelier_2,Chandelier,Neuronal: GABAergic,1500
+L2/3 IT_1,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_10,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_12,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_13,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_2,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_3,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_5,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_6,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_7,L2/3 IT,Neuronal: Glutamatergic,1500
+L2/3 IT_8,L2/3 IT,Neuronal: Glutamatergic,1500
+L4 IT_1,L4 IT,Neuronal: Glutamatergic,1500
+L4 IT_2,L4 IT,Neuronal: Glutamatergic,1500
+L4 IT_3,L4 IT,Neuronal: Glutamatergic,1500
+L4 IT_4,L4 IT,Neuronal: Glutamatergic,1500
+L5 ET_1,L5 ET,Neuronal: Glutamatergic,806
+L5 ET_2,L5 ET,Neuronal: Glutamatergic,1500
+L5 IT_1,L5 IT,Neuronal: Glutamatergic,1500
+L5 IT_2,L5 IT,Neuronal: Glutamatergic,1500
+L5 IT_3,L5 IT,Neuronal: Glutamatergic,1500
+L5 IT_5,L5 IT,Neuronal: Glutamatergic,1500
+L5 IT_6,L5 IT,Neuronal: Glutamatergic,1500
+L5 IT_7,L5 IT,Neuronal: Glutamatergic,1500
+L5/6 NP_1,L5/6 NP,Neuronal: Glutamatergic,1500
+L5/6 NP_2,L5/6 NP,Neuronal: Glutamatergic,1500
+L5/6 NP_3,L5/6 NP,Neuronal: Glutamatergic,695
+L5/6 NP_4,L5/6 NP,Neuronal: Glutamatergic,1458
+L5/6 NP_6,L5/6 NP,Neuronal: Glutamatergic,943
+L6 CT_1,L6 CT,Neuronal: Glutamatergic,1500
+L6 CT_2,L6 CT,Neuronal: Glutamatergic,1500
+L6 CT_3,L6 CT,Neuronal: Glutamatergic,874
+L6 CT_4,L6 CT,Neuronal: Glutamatergic,619
+L6 IT Car3_1,L6 IT Car3,Neuronal: Glutamatergic,1500
+L6 IT Car3_2,L6 IT Car3,Neuronal: Glutamatergic,1500
+L6 IT Car3_3,L6 IT Car3,Neuronal: Glutamatergic,1500
+L6 IT_1,L6 IT,Neuronal: Glutamatergic,1500
+L6 IT_2,L6 IT,Neuronal: Glutamatergic,1500
+L6b_1,L6b,Neuronal: Glutamatergic,1500
+L6b_2,L6b,Neuronal: Glutamatergic,1500
+L6b_3,L6b,Neuronal: Glutamatergic,164
+L6b_4,L6b,Neuronal: Glutamatergic,1500
+L6b_5,L6b,Neuronal: Glutamatergic,619
+L6b_6,L6b,Neuronal: Glutamatergic,1500
+Lamp5_1,Lamp5,Neuronal: GABAergic,1500
+Lamp5_2,Lamp5,Neuronal: GABAergic,1500
+Lamp5_3,Lamp5,Neuronal: GABAergic,1500
+Lamp5_4,Lamp5,Neuronal: GABAergic,1143
+Lamp5_5,Lamp5,Neuronal: GABAergic,1500
+Lamp5_6,Lamp5,Neuronal: GABAergic,1500
+Lamp5_Lhx6_1,Lamp5 Lhx6,Neuronal: GABAergic,1500
+Pax6_1,Pax6,Neuronal: GABAergic,1500
+Pax6_2,Pax6,Neuronal: GABAergic,1290
+Pax6_3,Pax6,Neuronal: GABAergic,695
+Pax6_4,Pax6,Neuronal: GABAergic,1383
+Pvalb_1,Pvalb,Neuronal: GABAergic,1500
+Pvalb_10,Pvalb,Neuronal: GABAergic,1500
+Pvalb_12,Pvalb,Neuronal: GABAergic,1500
+Pvalb_13,Pvalb,Neuronal: GABAergic,1478
+Pvalb_14,Pvalb,Neuronal: GABAergic,1500
+Pvalb_15,Pvalb,Neuronal: GABAergic,1500
+Pvalb_2,Pvalb,Neuronal: GABAergic,1500
+Pvalb_3,Pvalb,Neuronal: GABAergic,1500
+Pvalb_5,Pvalb,Neuronal: GABAergic,1500
+Pvalb_6,Pvalb,Neuronal: GABAergic,1500
+Pvalb_7,Pvalb,Neuronal: GABAergic,1500
+Pvalb_8,Pvalb,Neuronal: GABAergic,1422
+Pvalb_9,Pvalb,Neuronal: GABAergic,1500
+Sncg_1,Sncg,Neuronal: GABAergic,1500
+Sncg_2,Sncg,Neuronal: GABAergic,1133
+Sncg_3,Sncg,Neuronal: GABAergic,1500
+Sncg_4,Sncg,Neuronal: GABAergic,1500
+Sncg_5,Sncg,Neuronal: GABAergic,1500
+Sncg_6,Sncg,Neuronal: GABAergic,1500
+Sncg_8,Sncg,Neuronal: GABAergic,1500
+Sst Chodl_1,Sst Chodl,Neuronal: GABAergic,684
+Sst Chodl_2,Sst Chodl,Neuronal: GABAergic,626
+Sst_1,Sst,Neuronal: GABAergic,1500
+Sst_10,Sst,Neuronal: GABAergic,1500
+Sst_11,Sst,Neuronal: GABAergic,1480
+Sst_12,Sst,Neuronal: GABAergic,1500
+Sst_13,Sst,Neuronal: GABAergic,1500
+Sst_19,Sst,Neuronal: GABAergic,1500
+Sst_2,Sst,Neuronal: GABAergic,1500
+Sst_20,Sst,Neuronal: GABAergic,1500
+Sst_22,Sst,Neuronal: GABAergic,751
+Sst_23,Sst,Neuronal: GABAergic,1500
+Sst_25,Sst,Neuronal: GABAergic,1500
+Sst_3,Sst,Neuronal: GABAergic,1500
+Sst_4,Sst,Neuronal: GABAergic,1500
+Sst_5,Sst,Neuronal: GABAergic,1500
+Sst_7,Sst,Neuronal: GABAergic,1500
+Sst_9,Sst,Neuronal: GABAergic,1500
+Vip_1,Vip,Neuronal: GABAergic,1500
+Vip_11,Vip,Neuronal: GABAergic,1500
+Vip_12,Vip,Neuronal: GABAergic,1500
+Vip_13,Vip,Neuronal: GABAergic,1500
+Vip_14,Vip,Neuronal: GABAergic,1428
+Vip_15,Vip,Neuronal: GABAergic,1500
+Vip_16,Vip,Neuronal: GABAergic,1493
+Vip_18,Vip,Neuronal: GABAergic,1500
+Vip_19,Vip,Neuronal: GABAergic,1500
+Vip_2,Vip,Neuronal: GABAergic,1500
+Vip_21,Vip,Neuronal: GABAergic,1500
+Vip_23,Vip,Neuronal: GABAergic,1500
+Vip_4,Vip,Neuronal: GABAergic,1500
+Vip_5,Vip,Neuronal: GABAergic,1500
+Vip_6,Vip,Neuronal: GABAergic,1500
+Vip_9,Vip,Neuronal: GABAergic,1500

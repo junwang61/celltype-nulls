@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "celltype-nulls: autocorrelation-preserving null models for cell-type-level association testing"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Xia
+    given-names: Jun
+  - family-names: Qin
+    given-names: Chao
+  - family-names: Liu
+    given-names: Hongdi
+  - family-names: Wen
+    given-names: Yong
+  - family-names: Yang
+    given-names: Dongmei
+  - family-names: Zhong
+    given-names: Chen
+  - family-names: Wang
+    given-names: Jun
