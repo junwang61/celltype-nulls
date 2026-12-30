@@ -1,7 +1,8 @@
 """
 gene_geometry_independence.py — transcriptome-wide correlates of vulnerability
 with (i) a cell-type geometry that does not contain the tested genes, and
-(ii) enough surrogates to resolve the Benjamini-Hochberg threshold.
+(ii) enough surrogates to resolve the Benjamini-Hochberg threshold
+(revision: reviewer 1, points 3 and 4).
 
 Real vulnerability (MTG snATAC) is correlated with the mean expression of every
 expressed gene across supertypes; P from variogram surrogates of vulnerability,

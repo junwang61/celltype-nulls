@@ -1,5 +1,5 @@
 """
-figures_supp.py — supplementary figures (Additional
+figures_supp.py — supplementary figures added in revision 1 (Additional
 file 1, Figs S3-S7). Same style and overlap checks as figures.py; every
 panel is read from a saved result table.
 

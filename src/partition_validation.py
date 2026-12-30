@@ -1,7 +1,7 @@
 """
 partition_validation.py — validation of the identity-matched partition test
 with null partitions NOT drawn through the coherence statistic it conditions
-on.
+on (revision: reviewer 1, point 5).
 
 calibration_identity_null.py drew synthetic partitions with probability
 increasing in transcriptomic coherence (logit snRNA AUROC), the covariate the

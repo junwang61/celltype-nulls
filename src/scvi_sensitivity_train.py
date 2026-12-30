@@ -1,6 +1,7 @@
 """
 scvi_sensitivity_train.py — retrain the snRNA latent space with other scVI
-hyperparameters and recompute the supertype centroids. Runs in an environment with scvi-tools (here aml_sp, GPU);
+hyperparameters and recompute the supertype centroids (revision: reviewer 3,
+minor point 3). Runs in an environment with scvi-tools (here aml_sp, GPU);
 the downstream evaluation (scvi_sensitivity_eval.py) runs in the analysis
 environment.
 

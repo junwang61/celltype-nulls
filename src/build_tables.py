@@ -1,5 +1,5 @@
 """
-build_tables.py — main-text Tables 1 and 2, read from saved
+build_tables.py — main-text Tables 1 and 2 of revision 1, read from saved
 result tables (no recomputation).
 
 Table 1  False-positive rate of each test at nominal alpha = 0.05 (and 0.01)

@@ -1,6 +1,6 @@
 """
 geometry_mismatch.py — calibration when the maps are NOT generated on the
-geometry the surrogates are built from.
+geometry the surrogates are built from (revision: reviewer 2, point 2).
 
 In simulation_celltype_nulls.py both maps are Gaussian fields over the same
 scVI centroid distances that the MSR and variogram surrogates use. Here the

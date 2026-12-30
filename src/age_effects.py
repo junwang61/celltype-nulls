@@ -1,6 +1,6 @@
 """
 age_effects.py — does donor age affect vulnerability, soma volume or cell-type
-identity? The age-adjusted vulnerability map
+identity? (Revision: reviewer 3, point 2.) The age-adjusted vulnerability map
 is computed in vulnerability_robustness.py; this script covers soma volume and
 identity.
 

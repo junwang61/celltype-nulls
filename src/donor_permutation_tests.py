@@ -1,6 +1,6 @@
 """
 donor_permutation_tests.py — a second, model-free test for the cell-type
-associations of vulnerability.
+associations of vulnerability (revision: reviewer 2, point 2).
 
 The variogram surrogate test asks whether an association is stronger than
 expected for maps with the autocorrelation of vulnerability on the cell-type

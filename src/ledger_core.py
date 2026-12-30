@@ -1,5 +1,5 @@
 """
-ledger_core.py — every number quoted in the
+ledger_core.py — every number quoted in the the journal
 manuscript, read from the result table that produced it.
 
 Output: results/tables/results_ledger_core.csv (key, value, source table, how)

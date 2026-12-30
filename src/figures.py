@@ -30,7 +30,7 @@ import celltype_nulls as cn
 panel = lambda ax, letter: fs.panel(ax, letter.lower())          # BMC style: lower-case panel letters
 
 ROOT = os.path.dirname(HERE); TAB = os.path.join(ROOT, "results", "tables")
-OUT = os.path.join(ROOT, "results", "figures")
+OUT = os.environ.get("FIG_OUT", os.path.join(ROOT, "results", "figures"))     # revision 2: FIG_OUT=results/figures_r2
 W = 170 * MM
 T = lambda n, **k: pd.read_csv(os.path.join(TAB, n), **k)
 SAVE = lambda fig, name: fs.save(fig, name, outdir=OUT, max_w=170.5, max_h=225.5)
@@ -499,7 +499,7 @@ def with_combined(d):
 
 
 def figure5():
-    """Calibration when the model of the surrogates is wrong."""
+    """Calibration when the model of the surrogates is wrong (revision 1)."""
     from matplotlib.colors import LinearSegmentedColormap
     R = T("representation_sensitivity.csv"); Ps = T("psychad_second_atlas.csv").set_index("class"); Rp = T("psychad_random_phenotypes.csv")
     G = with_combined(T("geometry_mismatch.csv")); Dn = with_combined(T("donor_null_benchmark.csv"))
@@ -754,7 +754,8 @@ def figure7():
 
 
 def soma_forest(ax, Dt):
-    """-log10 P of the excitatory soma-volume association under every test, estimator and adjustment."""
+    """-log10 P of the excitatory soma-volume association under every test, estimator and adjustment
+    (for the adjustment for all quality measures together, the combined test and donor permutation)."""
     ex = lambda n: os.path.exists(os.path.join(TAB, n))
     rows = []                                                     # (label, P variogram, P kernel GLS or donor permutation)
     pr = Dt[(Dt["class"] == "exc") & (Dt["map"] == "volume_section_z")].iloc[0]
@@ -764,7 +765,7 @@ def soma_forest(ax, Dt):
     rows.append(("| depth", pd_.P_variogram, gl("vulnerability~volume_section_z|depth")))
     if ex("donor_permutation_tests.csv"):
         D = T("donor_permutation_tests.csv"); v = D[(D["class"] == "exc") & (D.target == "soma volume (section z)")].P_donor_permutation.iloc[0]
-        rows.append(("Donor perm.", v, np.nan))
+        rows.append(("Donor perm.", v, np.nan, "donor"))
     if ex("vulnerability_robustness.csv"):
         R = T("vulnerability_robustness.csv"); R = R[R["class"] == "exc"].set_index("variant")
         for k, lab in (("clr", "CLR"), ("alr_stable", "ALR"), ("age_adjusted", "Covariates")):
@@ -775,6 +776,10 @@ def soma_forest(ax, Dt):
                        ("vulnerability ~ soma | slope_log_fragments", "| frag. slope"), ("vulnerability ~ soma | slope_log_umis", "| UMI slope")):
             if k in S.index:
                 rows.append((lab, S.loc[k, "P_variogram"], S.loc[k, "P_gls_kernel"]))
+    if ex("soma_strict_adjusted.csv"):                            # revision 2: all quality measures together
+        S2 = T("soma_strict_adjusted.csv").set_index("model")
+        rows.append(("| all quality", S2.loc["all quality", "P_combined"], S2.loc["all quality", "P_gls_kernel"], "combined"))
+        rows.append(("Donor perm. | all", S2.loc["all quality", "P_donor_perm_joint"], np.nan, "donor"))
     if ex("age_effects.csv"):
         A = T("age_effects.csv").set_index("analysis")
         k = "exc: vulnerability ~ age-adjusted soma volume"
@@ -784,18 +789,22 @@ def soma_forest(ax, Dt):
         Q = T("insitu_determinants.csv"); q = Q[(Q["class"] == "exc") & (Q["map"] == "volume_section_z")].iloc[0]
         rows.append(("In situ", q.P_variogram, gl("insitu~volume_section_z")))
     y = np.arange(len(rows))[::-1]
-    for yy, (lab, p1, p2) in zip(y, rows):
+    MK = {"variogram": ("o", "#08519C"), "combined": ("^", "#08519C"), "donor": ("s", INK)}
+    for yy, row in zip(y, rows):
+        lab, p1, p2 = row[:3]; mk, col = MK[row[3] if len(row) > 3 else "variogram"]
         cap = lambda p_: min(-np.log10(max(p_, 1e-12)), 5.0)          # P < 1e-5 drawn at the axis edge
-        ax.scatter(cap(p1), yy, s=18, color="#08519C", zorder=3, clip_on=False)
+        ax.scatter(cap(p1), yy, s=18, marker=mk, color=col, zorder=3, clip_on=False)
         if np.isfinite(p2):
             ax.scatter(cap(p2), yy, s=18, marker="D", facecolors="white", edgecolors="#A63603", lw=0.8, zorder=3, clip_on=False)
     vline(ax, -np.log10(0.05), -0.5, len(rows) - 0.5, **ALPHA_LINE); vline(ax, -np.log10(0.01), -0.5, len(rows) - 0.5, color=DEPLETED, lw=0.6, ls=(0, (4, 2)))
     ax.set_yticks(y); ax.set_yticklabels([r[0] for r in rows], fontsize=fs.FS - 1); ax.set_ylim(-0.7, len(rows) + 0.9)
     ax.set_xlabel("−log$_{10}$ P"); ax.set_xlim(0, 5.0); ax.set_xticks([0, 1, 2, 3, 4, 5]); ax.set_xticklabels(["0", "1", "2", "3", "4", "≥5"])
     free_legend(ax, handles=[Line2D([], [], marker="o", ls="", color="#08519C", ms=4, label="Variogram"),
+                             Line2D([], [], marker="^", ls="", color="#08519C", ms=4, label="Combined"),
+                             Line2D([], [], marker="s", ls="", color=INK, ms=4, label="Donor perm."),
                              Line2D([], [], marker="D", ls="", mfc="white", mec="#A63603", ms=4, label="Kernel GLS")],
                 order=LOC("upper right"), fontsize=fs.FS - 1, ncol=2, columnspacing=0.5)
-    title(ax, "Every check")
+    title(ax, "Tests and adjustments")
 
 
 # ----------------------------------------------------------------------------- Fig 8  chromatin

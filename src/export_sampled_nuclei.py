@@ -4,7 +4,7 @@ export_sampled_nuclei.py — the snRNA nuclei behind the supertype geometry
 same seed), written as one AnnData with raw UMIs, the atlas scVI latent, and
 per-nucleus QC and donor covariates. Used to retrain scVI with other
 hyperparameters (scvi_sensitivity.py), for donor-split geometries and for the
-QC and age analyses.
+QC and age analyses of the revision.
 
 Output: data/sc/SEAAD_MTG/sampled_neuronal_nuclei.h5ad
 """

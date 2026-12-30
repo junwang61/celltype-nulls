@@ -1,5 +1,6 @@
 """
-moran_ablation.py — standardised Moran's I and its dependence on the graph.
+moran_ablation.py — standardised Moran's I and its dependence on the graph
+(revision: reviewer 3, minor points 1 and 2).
 
 For the MTG snATAC vulnerability map of each class, Moran's I is computed on
 symmetrised k-nearest-neighbour graphs of the scVI centroids (k = 2-20) and

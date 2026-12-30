@@ -1,7 +1,7 @@
 """
 scvi_sensitivity_eval.py — does Moran's I of vulnerability, calibration, or the
 cell-type associations depend on the scVI hyperparameters behind the geometry?
-Reads the centroids of every retrained
+(Revision: reviewer 3, minor point 3.) Reads the centroids of every retrained
 latent (scvi_sensitivity_train.py) and, as reference, the atlas latent.
 
 Per configuration and class: Spearman correlation of pairwise centroid

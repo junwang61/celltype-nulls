@@ -9,7 +9,7 @@ testing in single-cell atlases, and the analyses of
 
 MIT licence. Python ≥ 3.10; NumPy, SciPy, pandas, scikit-learn, joblib (matplotlib for
 figures). Every number in the manuscript is recorded, with the table it was read from, in
-`results/tables/results_ledger_r1.csv`.
+`results/tables/results_ledger_r2.csv`.
 
 ## Quick start: the tests
 
@@ -107,6 +107,8 @@ python src/gene_vulnerability_correlates.py; python src/gcea_null_calibration.py
 python src/gene_geometry_independence.py    # Monte Carlo resolution and gene-independent geometries (Fig. 6i)
 python src/vulnerability_determinants.py; python src/determinants_regions.py; python src/insitu_determinants.py      # Fig. 7
 python src/donor_permutation_tests.py; python src/soma_technical.py               # Table 2, Fig. 7f, Fig. S4
+python src/soma_strict_adjusted.py         # soma volume adjusted for all quality measures; combined test + donor permutation (Table 2, Fig. 7f)
+python src/table2_extra_tests.py; python src/association_uncertainty.py          # Table 2: remaining tests; bootstrap intervals of every association
 python src/export_sampled_nuclei.py; python src/age_effects.py                    # Fig. S5
 python src/scvi_sensitivity_train.py        # needs scvi-tools (GPU); then:
 python src/scvi_sensitivity_eval.py         # Fig. S6
@@ -116,10 +118,21 @@ python src/margin_specificity.py; python src/donor_atac_quality.py              
 python src/transfer_conditional.py; python src/gse_supertype_mapping.py; python src/gse_transfer_replication.py      # Fig. S2
 # figures, tables, ledger, manuscript
 python src/figure_data_extra.py
-python src/build_ledger.py; python src/build_tables.py
+python src/build_ledger_r2.py; python src/build_tables_r2.py
 python src/figures.py; python src/figures_supp.py 3 4 5 6 7
 python src/test_guards.py                   # alignment guards; no data needed
 ```
+
+## Changes in 1.1.0
+
+* `src/soma_strict_adjusted.py`: the soma-size association adjusted for all measures of transcriptional
+  complexity and nuclear quality together, tested with the combined test and a donor-permutation test in which
+  the pathology-dependent quality measures are recomputed with every permutation.
+* `src/association_uncertainty.py`: the donor-bootstrap uncertainty of vulnerability propagated into every
+  association (bootstrap intervals of r; share of bootstrap maps passing the combined test).
+* `src/table2_extra_tests.py`: kernel GLS and donor-permutation P for the associations with transcriptional
+  complexity and with Alzheimer's disease risk-gene specificity.
+* Ledger of every number in the text: `results/tables/results_ledger_r2.csv`.
 
 ## Licence
 

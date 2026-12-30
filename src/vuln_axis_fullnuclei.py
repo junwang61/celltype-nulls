@@ -8,7 +8,7 @@ Two changes vs the original excitatory axis (seaad_chromvar.vulnerability):
      subsample gives unbiased but noisy per-donor proportions (~360 cells per
      donor spread over 42 supertypes); the full set removes that noise.
   2. Three denominators are reported, because a within-class proportion drop
-     can also be produced by another population expanding:
+     can also be produced by another population expanding (reviewer point):
        within_class  — supertype / all nuclei of its own class in that donor
        neuronal      — supertype / all neuronal (exc + inh) nuclei in that donor
        all_cell      — supertype / all nuclei in that donor

@@ -1,5 +1,6 @@
 """
-donor_null_benchmark.py — a model-free benchmark of calibration.
+donor_null_benchmark.py — a model-free benchmark of calibration (revision:
+reviewer 2, point 2; reviewer 1, point 2).
 
 Null vulnerability maps are obtained without any generative model of cell-type
 maps: pseudo-progression is permuted across the 84 donors and every

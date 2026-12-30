@@ -1,6 +1,6 @@
 """
-build_ledger.py — results ledger: every entry of
-ledger_methods.py plus every further number in the text, each read from the
+build_ledger.py — results ledger of revision 1: every entry of
+ledger_methods.py plus every number added in the revision, each read from the
 table that produced it.
 
 Output: results/tables/results_ledger_r1.csv

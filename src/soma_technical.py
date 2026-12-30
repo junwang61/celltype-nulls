@@ -1,7 +1,7 @@
 """
 soma_technical.py — can the soma-size association with excitatory
 vulnerability be explained by a technical, pathology-dependent loss of large
-nuclei?
+nuclei? (Revision: reviewer 2, point 3.)
 
 1. Transcriptional complexity. Per supertype: mean detection fraction (genes
    detected in >0 UMI, averaged over genes; supertype_detect_frac_mtg), median

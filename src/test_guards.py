@@ -3,7 +3,7 @@ test_guards.py — tests for the two numerical guards.
 
 These are the checks that would have caught the faults described in
 the README. They use small synthetic inputs and need no data
-download, so a user can run them directly:
+download, so a reviewer can run them directly:
 
     python src/test_guards.py
 """
